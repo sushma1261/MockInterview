@@ -1,0 +1,6 @@
+[submodule "MockInterview-frontend"]
+	path = MockInterview-frontend
+	url = https://github.com/sushma1261/MockInterview-frontend.git
+[submodule "MockInterview-backend"]
+	path = MockInterview-backend
+	url = https://github.com/sushma1261/MockInterview-backend.git
